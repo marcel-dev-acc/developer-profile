@@ -363,3 +363,37 @@ html.cc-open body {
 .site-footer button:hover {
   color: var(--cc-text);
 }
+
+.mjhub-footer-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  max-width: 100%;
+  text-align: start;
+  font-size: .875rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.mjhub-footer-credit img {
+  flex: none;
+  box-sizing: border-box;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: .2rem;
+  border-radius: .25rem;
+  background: #19171e;
+  object-fit: contain;
+}
+.mjhub-footer-credit strong {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.mjhub-footer-credit em { display: block; }
+
+.site-footer .mjhub-footer-credit {
+  justify-content: center;
+  flex-basis: 100%;
+  margin-top: .5rem;
+  text-decoration: none;
+}

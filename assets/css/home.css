@@ -402,9 +402,10 @@ html {
     transform: translate(-50%, -50%);
   }
 
-  .section-nav-link:nth-child(1) { --angle: -60deg; }
-  .section-nav-link:nth-child(2) { --angle: 0deg; }
-  .section-nav-link:nth-child(3) { --angle: 60deg; }
+  .section-nav-link:nth-child(1) { --angle: -66deg; }
+  .section-nav-link:nth-child(2) { --angle: -22deg; }
+  .section-nav-link:nth-child(3) { --angle: 22deg; }
+  .section-nav-link:nth-child(4) { --angle: 66deg; }
 
   .section-nav-label {
     position: absolute;
@@ -575,6 +576,10 @@ html {
 .site-screenshot {
   display: block;
   width: 100%;
+  height: auto;
+  aspect-ratio: 1600 / 814;
+  object-fit: cover;
+  object-position: top;
 }
 
 /* Screenshots link to their site */
